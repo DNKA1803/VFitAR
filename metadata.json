@@ -1,0 +1,7 @@
+{
+  "name": "VFIT - Giải Pháp AR Thử Trang Sức",
+  "description": "Nền tảng công nghệ AR hiện đại cho phép người dùng thử trang sức trực tuyến một cách chân thực và nhanh chóng.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
